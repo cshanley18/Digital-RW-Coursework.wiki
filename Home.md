@@ -19,3 +19,6 @@ Welcome to the Digital-RW-Coursework wiki!
 3 - Parsed and extracted texts are unaligned, since the parsed text is still in progress.
 
 4 - Other notes: Script has been substantially updated.  It now runs on all files at once.  In addition, it now returns an ordered text, as opposed to simply a list of unique words.  The parsing and extracting of a morpheus reply has been broken into two sections, with a second script added to extract the text from the morpheus reply.
+
+**12-7-16:**
+ Added a transcript of steps for work thus far in Portfolio 3.  These are the steps carried out on the VM, using the Halincarnassus machine in the Lab as host operating system.  
